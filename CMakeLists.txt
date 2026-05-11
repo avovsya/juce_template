@@ -45,9 +45,7 @@ if(APPLE)
 endif()
 
 if(BUILD_FOR_IOS)
-    # TODO: Replace with your Apple Developer Team ID
-    # (Xcode → Settings → Accounts shows it under your team name).
-    set(DEVELOPMENT_TEAM_ID "XXXXXXXXXX" CACHE STRING "Apple Developer Team ID")
+    set(DEVELOPMENT_TEAM_ID "459NG4GM5R" CACHE STRING "Apple Developer Team ID")
     set(CMAKE_XCODE_ATTRIBUTE_DEVELOPMENT_TEAM "${DEVELOPMENT_TEAM_ID}")
     set(CMAKE_XCODE_ATTRIBUTE_CODE_SIGN_STYLE  "Automatic")
     set(CMAKE_XCODE_ATTRIBUTE_CODE_SIGN_IDENTITY "iPhone Developer")
@@ -82,22 +80,18 @@ endif()
 
 juce_add_plugin(JuceTemplate
     VERSION ${JUCETEMPLATE_VERSION}
-    # TODO: Replace with your company name (appears in DAW menus).
-    COMPANY_NAME            "Your Company"
+    COMPANY_NAME            "Freefall Studio"
     IS_SYNTH                TRUE
     NEEDS_MIDI_INPUT        TRUE
     NEEDS_MIDI_OUTPUT       TRUE
     IS_MIDI_EFFECT          FALSE
     EDITOR_WANTS_KEYBOARD_FOCUS FALSE
     COPY_PLUGIN_AFTER_BUILD TRUE
-    # TODO: Replace with unique 4-character codes. Apple/Steinberg use these
-    # to identify your manufacturer / plugin. Must be unique across plugins.
-    PLUGIN_MANUFACTURER_CODE Yurc
+    PLUGIN_MANUFACTURER_CODE FFST
     PLUGIN_CODE              Jtmp
     FORMATS                 ${PLUGIN_FORMATS}
     PRODUCT_NAME            "JuceTemplate"
-    # TODO: Replace with your reverse-DNS bundle ID.
-    BUNDLE_ID               com.yourcompany.jucetemplate
+    BUNDLE_ID               com.freefallstudio.jucetemplate
     VST3_CATEGORIES         "Instrument|Synth"
     AU_MAIN_TYPE            "kAudioUnitType_MusicDevice"
     # Landscape-only on iOS (the template plugin assumes wide layouts).
